@@ -1,0 +1,16 @@
+<h1>Contact Us</h1>
+<form [formGroup]="contactForm">
+    <div class="form-group">
+        <label for="email" class="form-label">Email address</label>
+        <input type="text" class="form-control" id="email" formControlName="email">
+    </div>
+    <div class="form-group">
+        <label for="comment" class="form-label">Comment</label>
+        <input type="text" class="form-control" id="comment" formControlName="comment">
+    </div>
+    <button (click)="submit()" class="btn btn-primary">Submit</button>
+</form>
+
+email = {{ contactForm.value.email}}
+<br>
+comment = {{ contactForm.value.comment}}

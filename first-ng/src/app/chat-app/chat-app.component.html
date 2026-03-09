@@ -1,0 +1,22 @@
+<h1>Contact Us</h1>
+<form [formGroup]="contactForm">
+    <div class="form-group">
+        <label for="name" class="form-label">Name</label>
+        <input type="text" class="form-control" id="name" formControlName="name" placeholder="Tom">
+    </div>
+    <div class="form-group">
+        <label for="message" class="form-label">Message</label>
+        <input type="text" class="form-control" id="message" formControlName="comment" placeholder="Hello Mary">
+    </div>
+    <button type="button" (click)="submit()" class="btn btn-primary">Send</button>
+</form>
+
+@if (submittedMessages.length) {
+<hr>
+@for (message of submittedMessages; track $index) {
+<h2>{{ message.name }}</h2>
+<p>{{ message.comment }}</p>
+}
+}
+
+<!-- https://www.w3schools.com/angular/angular_conditional_rendering.asp -->

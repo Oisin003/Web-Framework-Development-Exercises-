@@ -1,0 +1,7 @@
+{
+  "players": [
+    { "id": 100, "name": "Pedri", "full_name": "Pedro González López", "dob": "November 25, 2002" },
+    { "id": 101, "name": "Gavi", "full_name": "Pablo Páez Gavira", "dob": "August 5, 2004" },
+    { "id": 102, "name": "Yamal", "full_name": "Lamine Yamal", "dob": "July 13, 2007" }
+  ]
+}

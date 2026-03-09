@@ -1,0 +1,7 @@
+<img
+    [src]="isFavourite ? favouriteImageUrl : notFavouriteImageUrl"
+    [title]="isFavourite ? 'Remove from favourites' : 'Add to favourites'"
+    [alt]="isFavourite ? 'Favourite selected' : 'Favourite not selected'"
+    class="favourite-icon"
+    (click)="onFavouriteClick()"
+/>

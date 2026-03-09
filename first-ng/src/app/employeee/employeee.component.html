@@ -1,0 +1,9 @@
+name = {{ empolyee.name | uppercase }}
+<br>
+taxCredits = {{ empolyee.taxCredits | currency : 'EUR'}} 
+<br> creditRating = {{ empolyee.creditRating | number : '1.2-2' }}
+<br>
+rate = {{ empolyee.rate }}
+<br>
+dob = {{ empolyee.dob | date : 'fullDate' }}
+<br>

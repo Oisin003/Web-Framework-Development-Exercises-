@@ -1,0 +1,32 @@
+<h2>Players</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Full Name</th>
+            <th>DOB</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for (player of players; track player.id) {
+            <tr>
+                <td>{{ player.id }}</td>
+                <td><a routerLink="/player/{{player.id}}">{{ player.name }}</a></td>
+                <td>{{ player.full_name }}</td>
+                <td>{{ player.dob }}</td>
+            </tr>
+        } @empty {
+            <tr>
+                <td colspan="4">There are currently no Players :(</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<br>
+
+<h3>Add New Player</h3>
+<p>Adding: {{ newPlayer | json }}</p>
+<button (click)="addPlayer()">Add Player</button>

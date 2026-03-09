@@ -1,0 +1,20 @@
+<h2>NBA Players</h2>
+
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Team</th>
+    </tr>
+    @for(player of players; track player.ID){
+        <tr>
+            <td>{{ player.ID }}</td>
+            <td>{{ player.NAME }}</td>
+            <td>{{ player.TEAMCODE }}</td>
+        </tr>
+    } @empty {
+        <tr>
+            <td colspan="3">There are currently no Players :(</td>
+        </tr>
+    }
+</table>

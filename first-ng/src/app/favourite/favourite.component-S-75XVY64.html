@@ -1,0 +1,3 @@
+<img [src]="isFavourite ? 'assets/star.svg' : 'assets/star-empty.svg'"
+    [title]="isFavourite ? 'Remove from favourites' : 'Add to favourites'" alt="favourite star" width="30px"
+    height="30px" (click)="onClick()" style="cursor: pointer;">
